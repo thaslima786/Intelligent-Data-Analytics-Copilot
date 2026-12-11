@@ -2,10 +2,12 @@
 import os
 from dotenv import load_dotenv
 from google import genai
+import streamlit as st
 
 load_dotenv()
 
-API_KEY = os.getenv("GEMINI_API_KEY")
+
+os.getenv("GEMINI_API_KEY") or st.secrets.get("GEMINI_API_KEY")
 
 
 def ask_ai_assistant(question, df):
