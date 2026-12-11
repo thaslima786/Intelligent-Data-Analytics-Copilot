@@ -6,8 +6,7 @@ import streamlit as st
 
 load_dotenv()
 
-
-os.getenv("GEMINI_API_KEY") or st.secrets.get("GEMINI_API_KEY")
+API_KEY = os.getenv("GEMINI_API_KEY") or st.secrets.get("GEMINI_API_KEY")
 
 
 def ask_ai_assistant(question, df):
