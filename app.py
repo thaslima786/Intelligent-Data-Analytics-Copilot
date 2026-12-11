@@ -95,7 +95,7 @@ st.sidebar.title("📊 Analytics Copilot")
 
 try:
     response = requests.get(
-        "http://127.0.0.1:8000/health",
+        "https://intelligent-data-analytics-api.onrender.com/health",
         timeout=3
     )
 
@@ -177,7 +177,7 @@ if uploaded_file is not None:
             # Dataset Summary API
 
             api_response = requests.post(
-                "http://127.0.0.1:8000/dataset/summary",
+                "https://intelligent-data-analytics-api.onrender.com/dataset/summary",
                 json={"data": dataset_data},
                 timeout=10
             )
@@ -221,7 +221,7 @@ if uploaded_file is not None:
                 # --------------------------------
 
                 statistics_response = requests.post(
-                    "http://127.0.0.1:8000/dataset/statistics",
+                    "https://intelligent-data-analytics-api.onrender.com/dataset/statistics",
                     json={"data": dataset_data},
                     timeout=10
                 )
@@ -827,7 +827,7 @@ if (
             }
 
             chart_response = requests.post(
-                "http://127.0.0.1:8000/dataset/chart-data",
+                "https://intelligent-data-analytics-api.onrender.com/dataset/chart-data",
                 json={
                     "data": dataset_data,
                     "chart_type": chart_type_api[chart_type],
